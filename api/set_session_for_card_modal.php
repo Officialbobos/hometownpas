@@ -1,9 +1,6 @@
-<?php
-<<<<<<< HEAD
-=======
+<?php 
 // Path: C:\xampp\htdocs\hometownbank\api\set_session_for_card_modal.php
 
->>>>>>> 9279b39ec00731d3162e0fb489128bbccc0f0f75
 session_start();
 require_once __DIR__ . '/../vendor/autoload.php'; // For Dotenv
 require_once __DIR__ . '/../Config.php'; // For BASE_URL etc.
@@ -14,7 +11,6 @@ if (file_exists($dotenvPath . '/.env')) {
     Dotenv\Dotenv::createImmutable($dotenvPath)->load();
 }
 
-<<<<<<< HEAD
 header('Content-Type: application/json');
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
@@ -38,7 +34,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 } else {
     echo json_encode(['status' => 'error', 'message' => 'Invalid request method.']);
 }
-=======
 // Ensure the request is JSON
 header('Content-Type: application/json');
 
@@ -71,4 +66,3 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     http_response_code(405); // Method Not Allowed
     echo json_encode(['status' => 'error', 'message' => 'Invalid request method. Only POST is allowed.']);
 }
->>>>>>> 9279b39ec00731d3162e0fb489128bbccc0f0f75
