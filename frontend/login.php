@@ -115,7 +115,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['login'])) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>HomeTown Bank - User Login</title>
+    <title>HomeTown - User Login</title>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     
     <link rel="stylesheet" href="<?php echo BASE_URL; ?>/style.css"> 
@@ -175,7 +175,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['login'])) {
     </div>
 
     <footer>
-        <p>&copy; 2025 HomeTown Bank Pa. All rights reserved.</p>
+        <p>&copy; 2025 HomeTown Pa. All rights reserved.</p>
         <div class="footer-links">
             <a href="<?php echo BASE_URL; ?>/heritagebank_admin/index.php">Privacy Policy</a>
             <a href="#">Terms of Service</a>

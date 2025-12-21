@@ -150,7 +150,7 @@ if (!function_exists('get_currency_symbol')) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Accounts - HomeTown Bank Pa</title>
+    <title>My Accounts - HomeTown Pa</title>
     <link rel="stylesheet" href="<?php echo BASE_URL; ?>/frontend/style.css">
     <link rel="stylesheet" href="<?php echo rtrim(BASE_URL, '/'); ?>/frontend/accounts.css">
 
